@@ -1,0 +1,26 @@
+############    application settings   ############
+for_window [app_id="clipse"] floating enable, move position center, resize set 520 600 
+for_window [app_id="Impala"] floating enable, move position center, resize set 800 600 
+for_window [app_id="btop"] floating enable, move position center, resize set 850 600 
+for_window [app_id="Wiremix"] floating enable, move position center, resize set 600 300 
+# focus, floating, & sticky
+for_window [app_id="(?i)(?:blueman-manager|azote|gnome-disks)"] floating enable
+for_window [app_id="(?i)(?:pavucontrol|nm-connection-editor|gsimplecal|galculator)"] floating enable
+for_window [app_id="(?i)(?:firefox|chromium)"] border none
+for_window [title="(?i)(?:copying|deleting|moving|save)"] floating enable
+for_window [app_id="org.gnome.NautilusPreviewer"] floating enable
+popup_during_fullscreen smart
+
+for_window  [title="rofi"] corner_radius 12
+for_window  [app_id="Rofi"] corner_radius 12
+# layer_effects   "rofi" corner_radius 12
+
+for_window  [app_id="foot"] floating enable, resize set 600 300, scratchpad_minimized enable
+
+assign [app_id="Steam"] 9
+for_window [title="(?i)(?:Steam)"] move workspace 9
+for_window [title="(?i)(?:Steam)"] inhibit_idle fullscreen
+for_window [app_id="(?i)(?:Steam)"] inhibit_idle fullscreen
+
+assign [app_id="Idle Clans"] 8
+for_window [title="(?i)(?:Idle Clans)"] move workspace 8

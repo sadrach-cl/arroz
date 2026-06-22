@@ -1,0 +1,19 @@
+set $Mod mod4 
+set $term kitty
+set $exit swaymsg exit 
+set $term_float foot
+set $filemanager dolphin
+# set $rofi rofi -show drun
+set $menu fuzzel   
+set $browser MOZ_ENABLE_WAYLAND=1 firefox
+include ./conf/byndsym
+include ./conf/outputs
+include ./conf/autostart
+include ./conf/workspaces
+include ./conf/keyboard
+include ./conf/pointer
+include ./conf/theme
+include ./conf/touchpad
+
+
+

@@ -1,0 +1,103 @@
+#############         Bindings           ##################
+bindsym $Mod+q kill             
+bindsym $Mod+Mod1+r exec swaymsg reload      
+bindsym $Mod+Shift+e exec swaymsg exit
+bindsym $Mod+Return       exec $term        
+bindsym $Mod+Shift+Return exec $term_float  # Terminal Floating
+bindsym $Mod+d            exec $menu        
+bindsym $Mod+l            exec hyprlock
+bindsym $Mod+e            exec nautilus
+bindsym $Mod+Shift+v exec alacritty --class clipse -e clipse
+bindsym $Mod+k input "type:keyboard" xkb_switch_layout next
+
+# screenshot
+# bindsym Print exec screenshot fullscreen
+# bindsym Control+Print exec screenshot display
+# bindsym Shift+Control+Print exec screenshot swappy
+# bindsym $Mod+Shift+Control+Print exec screenshot focused
+
+#############         Audio/Brightness Special Keys           ##################
+
+bindsym XF86AudioPlay exec playerctl play-pause
+bindsym XF86AudioNext exec playerctl next
+bindsym XF86AudioPrev exec playerctl previous
+bindsym XF86AudioStop exec playerctl stop
+bindsym XF86AudioMute exec pactl set-sink-mute 0 toggle
+bindsym XF86AudioRaiseVolume exec pactl set-sink-volume 0 +2%
+bindsym XF86AudioLowerVolume exec pactl set-sink-volume 0 -2%
+# backlight Monitor
+bindsym XF86MonBrightnessUp exec brightnessctl -d apple-panel-bl -c backlight set +5%
+bindsym XF86MonBrightnessDown exec brightnessctl -d apple-panel-bl -c backlight set 5%-
+# backlight keyboard
+bindsym XF86KbdBrightnessUp exec brightnessctl -d kbd_backlight -c leds set +5%
+bindsym XF86KbdBrightnessDown exec brightnessctl -d kbd_backlight -c leds set 5%-
+###########          Workspace Bindings          ###############
+
+# switch to workspace
+bindsym $Mod+1 workspace number 1
+bindsym $Mod+2 workspace number 2
+bindsym $Mod+3 workspace number 3
+bindsym $Mod+4 workspace number 4
+bindsym $Mod+5 workspace number 5
+bindsym $Mod+6 workspace number 6
+bindsym $Mod+7 workspace number 7
+bindsym $Mod+8 workspace number 8
+bindsym $Mod+9 workspace number 9
+bindsym $Mod+Tab workspace prev     # switch to next or previous workspace9
+# move focused container to workspace
+bindsym $Mod+Shift+1 move container to workspace number 1; workspace number 1
+bindsym $Mod+Shift+2 move container to workspace number 2; workspace number 2
+bindsym $Mod+Shift+3 move container to workspace number 3; workspace number 3
+bindsym $Mod+Shift+4 move container to workspace number 4; workspace number 4
+bindsym $Mod+Shift+5 move container to workspace number 5; workspace number 5
+bindsym $Mod+Shift+6 move container to workspace number 6; workspace number 6
+bindsym $Mod+Shift+7 move container to workspace number 7; workspace number 7
+bindsym $Mod+Shift+8 move container to workspace number 8; workspace number 8
+bindsym $Mod+Shift+9 move container to workspace number 9; workspace number 9
+
+############      Container/Window control  ############
+bindsym $Mod+f floating toggle
+
+bindsym $Mod+space focus mode_toggle
+# bindsym $Mod+space floating toggle  # Floating
+floating_modifier $Mod normal       # Move floating windows
+# make the current focus fullscreen
+bindsym $Mod+Shift+f fullscreen
+# Move the currently focused window to the scratchpad
+bindsym $Mod+Shift+z move scratchpad
+# Show the next scratchpad window or hide the focused scratchpad window.
+bindsym $Mod+z scratchpad show
+
+# alternatively, you can use the cursor keys:
+bindsym $Mod+Left   focus left
+bindsym $Mod+Down   focus down
+bindsym $Mod+Up     focus up
+bindsym $Mod+Right  focus right
+# move fowindows on  active workspace
+bindsym $Mod+Shift+Up    move up
+bindsym $Mod+Shift+Down  move down
+bindsym $Mod+Shift+Left  move left
+bindsym $Mod+Shift+Right move right
+# Resize windows
+bindsym $Mod+mod1+Right resize shrink width 10px
+bindsym $Mod+mod1+Down resize grow height 10px
+bindsym $Mod+mod1+Up resize shrink height 10px
+bindsym $Mod+mod1+Left resize grow width 10px
+# Resize floating windows with mouse scroll:
+bindsym --whole-window --border $Mod+button4 resize shrink height 5 px or 5 ppt
+bindsym --whole-window --border $Mod+button5 resize grow height 5 px or 5 ppt
+bindsym --whole-window --border $Mod+shift+button4 resize shrink width 5 px or 5 ppt
+bindsym --whole-window --border $Mod+shift+button5 resize grow width 5 px or 5 ppt
+
+# layout toggle
+bindsym mod1+Tab layout toggle tabbed stacking split
+# bindsym $Mod+Tab layout toggle splitv splith
+# switch to workspace with urgent window
+for_window [urgent="latest"] focus
+focus_on_window_activation   focus
+# container layout
+bindsym $Mod+h split h
+bindsym $Mod+v split v
+default_orientation horizontal
+
+

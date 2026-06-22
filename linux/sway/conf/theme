@@ -1,0 +1,26 @@
+# border & title
+for_window [title="^.*"] border pixel 0, title_format "<b> %class >> %title </b>"
+default_border pixel 0
+
+# gaps
+gaps inner 10
+gaps outer 10
+# smart_gaps on
+
+# SwayFx settings:
+corner_radius 8 
+# shadows enable
+dim_inactive_colors.unfocused #11111bee
+dim_inactive_colors.urgent #900000FF
+# layer_effects "eww" blur enable; shadows enable
+# default_dim_inactive  1.0
+# font
+font pango: Cartograph CF Demi-Bold-Italic 10
+# client.unfocused opacity 0,8
+
+
+#-----------------------border	backg	   txt	  indic	  child border
+client.focused         	#DDB6F2	#15121C	#DFDEF1 #92D2E8 #DDB6F2
+client.focused_inactive	#F5E0DC	#15121C	#DFDEF1	#92D2E8 #F5E0DC
+client.unfocused       	#C3BAC6	#15121C	#DFDEF1	#92D2E8 #1E1D2F
+client.urgent		#E38C8F	#15121C	#DFDEF1	#92D2E8 #E38C8F

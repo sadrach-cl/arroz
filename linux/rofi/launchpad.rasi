@@ -1,0 +1,12 @@
+/** Basic config file **/
+
+configuration {
+  show-icons: true;
+  // icon-theme:         "Papirus";
+  modi: "run,drun,window";
+  drun-display-format: "{icon} {name}";
+  hide-scrollbar: true;
+  location: 0;
+}
+
+@theme "launchpad"

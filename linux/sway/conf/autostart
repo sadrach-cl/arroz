@@ -1,0 +1,25 @@
+exec hypridle
+exec swaync
+exec fuzzel
+exec clipse -listen
+exec waybar -c ~/.config/waybar/sway.jsonc 
+exec wl-paste --type text --watch cliphist store
+exec wl-paste --type image --watch cliphist store
+exec waypaper --restore
+exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 
+
+exec systemctl --user import-environment DISPLAY WAYLAND_DISPLAY SWAYSOCK
+exec hash dbus-update-activation-environment 2>/dev/null && \
+    dbus-update-activation-environment --systemd DISPLAY WAYLAND_DISPLAY SWAYSOCK
+
+#exec  fusuma -d 
+############# no usadas o en estudio      ##################
+# exec  /usr/lib/polkit-1/polkit-agent-helper-1
+# exec swayidle timeout 360 nwg-lock timeout 420 'swaymsg "output * dpms off"' resume 'swaymsg "output * dpms on"' after-resume 'swaymsg "output * enable"' before-sleep 'nwg-lock' 
+# exec swayidle -w \
+#          timeout 360 'swaylock -f -C ~/.config/swaylock/config' \
+#          timeout 420 'swaymsg "output * dpms off"' \
+#           resume 'swaymsg "output * dpms on"' \
+#          before-sleep 'swaylock -f -C ~/.config/swaylock/config' \
+#exec wlsunset -t 4500 -T 6500 -l -33.4378 -L -70.6505 -g 1.0
+#exec lxplokit

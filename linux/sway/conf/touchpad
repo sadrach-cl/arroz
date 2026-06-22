@@ -1,0 +1,9 @@
+input "type:touchpad" {
+  natural_scroll enabled
+  scroll_method two_finger
+  tap enabled
+  drag enabled
+  drag_lock disabled
+  dwt enabled
+  middle_emulation enabled
+}
